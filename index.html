@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="app">
+    <header>
+    <h1>⛅Weather Dashboard</h1>
+    <p class="tag">Minimal, Beautiful, Real-Time Weather Info🌻 </p></header>
+    <main>
+        <div class="search">
+            <input type="text" name="city" id="cityNameInput"
+            placeholder="📍Enter The City Name.......................">
+            
+            
+            <button>search🔍</button> 
+        </div>
+        <div class="Dashboard">
+            <div class="icon">
+            <img id="cloud"  src="https://openweathermap.org/img/wn/04d@2x.png" alt="Weather Icon">
+            </div>
+            <div class="weatherInfo">
+                <h2 id="cityName">Silchar, IN</h2>
+                <P class="Temp"><span id="tempvalue">22</span>°C🌡️</P>
+                <P id="weatherDesk">overcast clouds</P>
+                <div class="others">
+                    <p>Humidity💧:<span id="humidity">95</span>%</p>
+                    <p>Wind💨       :<span id="wind">0.8</span>m/s</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>Your Real Time Weather Companion|By-Nikhila|Powered By OpenWeather</p>
+    </footer>
+
+</div>
+</body>
+<script src="script.js"></script>
+</html>
